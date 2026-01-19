@@ -4,7 +4,7 @@ This tool extracts credential information (Certifications, Exams, etc.) from Mic
 
 ## Project Structure
 
-- `scraper.py`: Fetches raw data from the API and saves individual JSON files to `output/raw/`.
+- `scraper.py`: Fetches good data from the API and saves individual JSON files to `output/raw/`.
 - `normalizer.py`: Reads raw files from `output/raw/`, normalizes fields, and saves to `output/credentials.json`.
 - `models.py`: Defines the strictly typed data schema.
 
