@@ -120,65 +120,9 @@ class Normalizer:
         print(f"Successfully normalized {len(normalized_list)} credentials.")
         print(f"Output saved to {self.output_file}")
 
-        # Save as Tabular Text Report
-        self.save_text_report(normalized_list)
 
-    def save_text_report(self, data):
-        # Create a unique filename with timestamp
-        import datetime
-        timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-        report_file = os.path.join(os.path.dirname(self.output_file), f"all_credentials_{timestamp}.txt")
-        
-        # Define column widths
-        widths = {
-            "ID": 15,
-            "Type": 15,
-            "Level": 15,
-            "Status": 10,
-            "Name": 60,
-            "Product": 20,
-            "Role": 20
-        }
-        
-        header = (
-            f"{'ID'.ljust(widths['ID'])} | "
-            f"{'Type'.ljust(widths['Type'])} | "
-            f"{'Level'.ljust(widths['Level'])} | "
-            f"{'Status'.ljust(widths['Status'])} | "
-            f"{'Name'.ljust(widths['Name'])} | "
-            f"{'Product'.ljust(widths['Product'])}"
-        )
-        separator = "-" * len(header)
-        
-        with open(report_file, "w", encoding="utf-8") as f:
-            f.write("MICROSOFT LEARN CREDENTIALS REPORT\n")
-            f.write("=" * len(header) + "\n\n")
-            f.write(header + "\n")
-            f.write(separator + "\n")
-            
-            for item in data:
-                # Truncate fields if they are too long to maintain tabular structure
-                c_id = str(item.get('credential_id', ''))[:widths['ID']-1]
-                c_type = str(item.get('credential_type', ''))[:widths['Type']-1]
-                level = str(item.get('level', ''))[:widths['Level']-1]
-                status = str(item.get('status', ''))[:widths['Status']-1]
-                name = str(item.get('name', ''))[:widths['Name']-1]
-                product = str(item.get('product', ''))[:widths['Product']-1]
-                
-                line = (
-                    f"{c_id.ljust(widths['ID'])} | "
-                    f"{c_type.ljust(widths['Type'])} | "
-                    f"{level.ljust(widths['Level'])} | "
-                    f"{status.ljust(widths['Status'])} | "
-                    f"{name.ljust(widths['Name'])} | "
-                    f"{product.ljust(widths['Product'])}"
-                )
-                f.write(line + "\n")
-
-            f.write("\n" + separator + "\n")
-            f.write(f"Total Records: {len(data)}\n")
-            
-        print(f"Consolidated text report saved to {report_file}")
+        # Text report generation disabled per user request
+        # self.save_text_report(normalized_list)
 
 if __name__ == "__main__":
     norm = Normalizer()
