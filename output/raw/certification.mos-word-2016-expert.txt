@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-expert-badge.svg
+roles: business-user
+levels: advanced
+subjects: 
+credential_types: certification, mos
+display_roles: Business User
+display_levels: Advanced
+display_subjects: 
+display_credential_types: , MOS
+hidden: False
+exams: 
+uid: certification.mos-word-2016-expert
+title: Microsoft Office Specialist: Word Expert (Office 2016)
+last_modified: 2025-02-05T01:17:00Z
+locale: en-us
+products: office-word
+display_products: Word
+url: /credentials/certifications/mos-word-2016-expert/

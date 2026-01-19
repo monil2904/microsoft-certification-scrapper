@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/github-administration.svg
+roles: administrator, devops-engineer, technology-manager
+levels: intermediate
+subjects: app-development, devops
+credential_types: certification, fundamentals
+display_roles: Administrator, DevOps Engineer, Technology Manager
+display_levels: Intermediate
+display_subjects: Application development, DevOps
+display_credential_types: , Fundamentals
+hidden: False
+exams: 
+uid: certification.github-administration
+title: GitHub Administration
+last_modified: 2025-09-25T18:01:00Z
+locale: en-us
+products: github
+display_products: GitHub
+url: /credentials/certifications/github-administration/

@@ -1,0 +1,17 @@
+icon_url: None
+roles: database-administrator, data-engineer, administrator
+levels: intermediate
+subjects: data-management, databases
+credential_types: applied skills
+display_roles: Database Administrator, Data Engineer, Administrator
+display_levels: Intermediate
+display_subjects: Data management, Databases
+display_credential_types: 
+hidden: False
+uid: applied-skill.migrate-sql-workloads-azure-sql-database
+title: Microsoft Applied Skills: Migrate SQL Server workloads to Azure SQL Database
+last_modified: 2025-05-21T16:47:00Z
+locale: en-us
+products: sql-server, azure, azure-sql-database
+display_products: SQL Server, Azure, Azure SQL Database
+url: /credentials/applied-skills/migrate-sql-workloads-azure-sql-database/

@@ -1,0 +1,38 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "administrator"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Administrator"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.modern-desktop",
+  "title": "Microsoft 365 Certified: Endpoint Administrator Associate",
+  "last_modified": "2025-12-23T19:52:00Z",
+  "locale": "en-us",
+  "products": [
+    "m365"
+  ],
+  "display_products": [
+    "Microsoft 365"
+  ],
+  "url": "/credentials/certifications/modern-desktop/"
+}

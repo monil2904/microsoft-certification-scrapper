@@ -1,0 +1,17 @@
+icon_url: None
+roles: administrator, security-engineer
+levels: intermediate
+subjects: security, cloud-security
+credential_types: applied skills
+display_roles: Administrator, Security Engineer
+display_levels: Intermediate
+display_subjects: Security, Cloud security
+display_credential_types: 
+hidden: False
+uid: applied-skill.secure-ai-solutions-in-the-cloud
+title: Microsoft Applied Skills: Secure AI Solutions in the Cloud
+last_modified: 2025-11-11T22:42:00Z
+locale: en-us
+products: microsoft-defender, defender-for-cloud, azure, azure-ai-foundry
+display_products: Microsoft Defender, Microsoft Defender for Cloud, Azure, Azure AI Foundry
+url: /credentials/applied-skills/secure-ai-solutions-in-the-cloud/

@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/certification-exam.svg
+roles: functional-consultant
+levels: intermediate
+subjects: 
+credential_types: examination
+display_roles: Functional Consultant
+display_levels: Intermediate
+display_subjects: 
+display_credential_types: 
+hidden: False
+exam_display_name: MB-230
+uid: exam.mb-230
+title: Microsoft Dynamics 365 Customer Service Functional Consultant
+last_modified: 2025-10-06T14:54:00Z
+locale: en-us
+products: dynamics-365, dynamics-customer-service
+display_products: Dynamics 365, Customer Service
+url: /credentials/certifications/exams/mb-230/

@@ -1,0 +1,38 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "business-user"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "mos"
+  ],
+  "display_roles": [
+    "Business User"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "MOS"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.mos-excel-for-business-finance-associate",
+  "title": "Microsoft Office Specialist: Excel for Business Finance Associate",
+  "last_modified": "2025-09-18T15:59:00Z",
+  "locale": "en-us",
+  "products": [
+    "office-excel"
+  ],
+  "display_products": [
+    "Excel"
+  ],
+  "url": "/credentials/certifications/mos-excel-for-business-finance-associate/"
+}

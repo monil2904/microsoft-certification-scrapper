@@ -1,0 +1,47 @@
+{
+  "icon_url": null,
+  "roles": [
+    "developer"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "app-development",
+    "backend-development",
+    "infrastructure",
+    "cloud-computing"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "Developer"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Application development",
+    "Backend development",
+    "Technical infrastructure",
+    "Cloud computing"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+  "title": "Microsoft Applied Skills: Develop data-driven applications by using Microsoft Azure SQL Database",
+  "last_modified": "2025-09-25T16:23:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure",
+    "azure-sql-database"
+  ],
+  "display_products": [
+    "Azure",
+    "Azure SQL Database"
+  ],
+  "url": "/credentials/applied-skills/develop-data-driven-applications-by-using-microsoft-azure-sql-database/"
+}

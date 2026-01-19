@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-expert-badge.svg
+roles: business-user
+levels: advanced
+subjects: 
+credential_types: certification, mos
+display_roles: Business User
+display_levels: Advanced
+display_subjects: 
+display_credential_types: , MOS
+hidden: False
+exams: 
+uid: certification.mos-excel-expert-365-apps
+title: Microsoft Office Specialist: Excel Expert (Microsoft 365 Apps)
+last_modified: 2025-02-05T01:17:00Z
+locale: en-us
+products: office-excel
+display_products: Excel
+url: /credentials/certifications/mos-excel-expert-m365-apps/

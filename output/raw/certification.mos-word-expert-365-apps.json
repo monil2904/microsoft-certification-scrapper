@@ -1,0 +1,38 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+  "roles": [
+    "business-user"
+  ],
+  "levels": [
+    "advanced"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "mos"
+  ],
+  "display_roles": [
+    "Business User"
+  ],
+  "display_levels": [
+    "Advanced"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "MOS"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.mos-word-expert-365-apps",
+  "title": "Microsoft Office Specialist: Word Expert (Microsoft 365 Apps)",
+  "last_modified": "2025-02-05T01:17:00Z",
+  "locale": "en-us",
+  "products": [
+    "office-word"
+  ],
+  "display_products": [
+    "Word"
+  ],
+  "url": "/credentials/certifications/mos-word-expert-m365-apps/"
+}

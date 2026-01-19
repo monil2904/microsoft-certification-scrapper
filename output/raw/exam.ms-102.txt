@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/certification-exam.svg
+roles: administrator
+levels: intermediate
+subjects: 
+credential_types: examination
+display_roles: Administrator
+display_levels: Intermediate
+display_subjects: 
+display_credential_types: 
+hidden: False
+exam_display_name: MS-102
+uid: exam.ms-102
+title: Microsoft 365 Administrator
+last_modified: 2025-11-10T18:56:00Z
+locale: en-us
+products: m365, office-365
+display_products: Microsoft 365, Office 365
+url: /credentials/certifications/exams/ms-102/

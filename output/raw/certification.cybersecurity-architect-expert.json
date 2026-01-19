@@ -1,0 +1,62 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+  "roles": [
+    "administrator",
+    "security-engineer",
+    "security-operations-analyst",
+    "solution-architect"
+  ],
+  "levels": [
+    "advanced"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Administrator",
+    "Security Engineer",
+    "Security Operations Analyst",
+    "Solution Architect"
+  ],
+  "display_levels": [
+    "Advanced"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [
+    {
+      "uid": "exam.sc-100",
+      "display_name": "SC-100",
+      "url": "/credentials/certifications/exams/sc-100/"
+    }
+  ],
+  "uid": "certification.cybersecurity-architect-expert",
+  "title": "Microsoft Certified: Cybersecurity Architect Expert",
+  "last_modified": "2025-12-23T19:52:00Z",
+  "locale": "en-us",
+  "products": [
+    "microsoft-defender",
+    "defender-for-cloud",
+    "microsoft-sentinel",
+    "entra",
+    "entra-id",
+    "defender-identity",
+    "defender-for-cloud-apps"
+  ],
+  "display_products": [
+    "Microsoft Defender",
+    "Microsoft Defender for Cloud",
+    "Microsoft Sentinel",
+    "Microsoft Entra",
+    "Microsoft Entra ID",
+    "Microsoft Defender for Identity",
+    "Microsoft Defender for Cloud Apps"
+  ],
+  "url": "/credentials/certifications/cybersecurity-architect-expert/"
+}

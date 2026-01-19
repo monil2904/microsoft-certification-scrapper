@@ -1,0 +1,17 @@
+icon_url: None
+roles: administrator
+levels: intermediate
+subjects: infrastructure, storage
+credential_types: applied skills
+display_roles: Administrator
+display_levels: Intermediate
+display_subjects: Technical infrastructure, Storage
+display_credential_types: 
+hidden: False
+uid: applied-skill.secure-storage-azure-files-azure-blob-storage
+title: Microsoft Applied Skills: Secure storage for Azure Files and Azure Blob Storage
+last_modified: 2025-05-21T16:47:00Z
+locale: en-us
+products: azure, azure-blob-storage
+display_products: Azure, Azure Blob Storage
+url: /credentials/applied-skills/secure-storage-azure-files-azure-blob-storage/

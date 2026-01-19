@@ -1,0 +1,54 @@
+{
+  "icon_url": "/media/learn/certification/badges/certification-exam.svg",
+  "roles": [
+    "administrator",
+    "security-engineer",
+    "security-operations-analyst",
+    "solution-architect"
+  ],
+  "levels": [
+    "advanced"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "examination"
+  ],
+  "display_roles": [
+    "Administrator",
+    "Security Engineer",
+    "Security Operations Analyst",
+    "Solution Architect"
+  ],
+  "display_levels": [
+    "Advanced"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "exam_display_name": "SC-100",
+  "uid": "exam.sc-100",
+  "title": "Microsoft Cybersecurity Architect",
+  "last_modified": "2025-12-23T19:52:00Z",
+  "locale": "en-us",
+  "products": [
+    "microsoft-defender",
+    "defender-for-cloud",
+    "microsoft-sentinel",
+    "entra",
+    "entra-id",
+    "defender-identity",
+    "defender-for-cloud-apps"
+  ],
+  "display_products": [
+    "Microsoft Defender",
+    "Microsoft Defender for Cloud",
+    "Microsoft Sentinel",
+    "Microsoft Entra",
+    "Microsoft Entra ID",
+    "Microsoft Defender for Identity",
+    "Microsoft Defender for Cloud Apps"
+  ],
+  "url": "/credentials/certifications/exams/sc-100/"
+}

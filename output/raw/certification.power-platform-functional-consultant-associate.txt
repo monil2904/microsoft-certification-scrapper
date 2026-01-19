@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-associate-badge.svg
+roles: functional-consultant
+levels: intermediate
+subjects: business-applications
+credential_types: certification, role-based
+display_roles: Functional Consultant
+display_levels: Intermediate
+display_subjects: Business applications
+display_credential_types: , Role-based
+hidden: False
+exams: 
+uid: certification.power-platform-functional-consultant-associate
+title: Microsoft Certified: Power Platform Functional Consultant Associate
+last_modified: 2025-04-29T21:54:00Z
+locale: en-us
+products: power-platform
+display_products: Microsoft Power Platform
+url: /credentials/certifications/power-platform-functional-consultant-associate/

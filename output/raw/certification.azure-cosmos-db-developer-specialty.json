@@ -1,0 +1,42 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-specialty-badge.svg",
+  "roles": [
+    "developer"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "data-management"
+  ],
+  "credential_types": [
+    "certification",
+    "specialty"
+  ],
+  "display_roles": [
+    "Developer"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Data management"
+  ],
+  "display_credential_types": [
+    "",
+    "Specialty"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.azure-cosmos-db-developer-specialty",
+  "title": "Microsoft Certified: Azure Cosmos DB Developer Specialty",
+  "last_modified": "2025-03-07T18:18:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/azure-cosmos-db-developer-specialty/"
+}

@@ -1,0 +1,41 @@
+{
+  "icon_url": null,
+  "roles": [
+    "administrator"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "infrastructure"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "Administrator"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Technical infrastructure"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.deploy-and-manage-microsoft-azure-arc-enabled-servers",
+  "title": "Microsoft Applied Skills: Deploy and manage Microsoft Azure Arc\u2013enabled servers",
+  "last_modified": "2025-05-21T16:47:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure",
+    "azure-arc"
+  ],
+  "display_products": [
+    "Azure",
+    "Azure Arc"
+  ],
+  "url": "/credentials/applied-skills/deploy-and-manage-microsoft-azure-arc-enabled-servers/"
+}

@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-associate-badge.svg
+roles: functional-consultant
+levels: intermediate
+subjects: business-applications, supply-chain-management
+credential_types: certification, role-based
+display_roles: Functional Consultant
+display_levels: Intermediate
+display_subjects: Business applications, Supply chain management
+display_credential_types: , Role-based
+hidden: False
+exams: 
+uid: certification.d365-functional-consultant-supply-chain-management
+title: Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate
+last_modified: 2025-09-30T21:19:00Z
+locale: en-us
+products: dynamics-365
+display_products: Dynamics 365
+url: /credentials/certifications/d365-functional-consultant-supply-chain-management/

@@ -1,0 +1,17 @@
+icon_url: None
+roles: developer
+levels: intermediate
+subjects: artificial-intelligence
+credential_types: applied skills
+display_roles: Developer
+display_levels: Intermediate
+display_subjects: Artificial intelligence
+display_credential_types: 
+hidden: False
+uid: applied-skill.extend-microsoft-365-copilot-with-declarative-agents-by-using-visual-studio-code
+title: Microsoft Applied Skills: Extend Microsoft 365 Copilot with declarative agents by using Visual Studio Code
+last_modified: 2025-06-24T19:57:00Z
+locale: en-us
+products: m365, microsoft-365-copilot
+display_products: Microsoft 365, Microsoft 365 Copilot
+url: /credentials/applied-skills/extend-microsoft-365-copilot-with-declarative-agents-by-using-visual-studio-code/

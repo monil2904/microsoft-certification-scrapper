@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-associate-badge.svg
+roles: business-analyst, business-owner, business-user, developer, solution-architect, support-engineer, technology-manager
+levels: intermediate
+subjects: business-applications
+credential_types: certification, role-based
+display_roles: Business Analyst, Business Owner, Business User, Developer, Solution Architect, Support Engineer, Technology Manager
+display_levels: Intermediate
+display_subjects: Business applications
+display_credential_types: , Role-based
+hidden: False
+exams: 
+uid: certification.d365-business-central-developer-associate
+title: Microsoft Certified: Dynamics 365 Business Central Developer Associate
+last_modified: 2025-05-10T14:31:00Z
+locale: en-us
+products: dynamics-365
+display_products: Dynamics 365
+url: /credentials/certifications/d365-business-central-developer-associate/

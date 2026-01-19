@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-associate-badge.svg
+roles: business-analyst, functional-consultant
+levels: intermediate
+subjects: business-applications, customer-relationship-management, marketing-sales, solution-design
+credential_types: certification, role-based
+display_roles: Business Analyst, Functional Consultant
+display_levels: Intermediate
+display_subjects: Business applications, Customer relationship management, Marketing and sales, Solution design
+display_credential_types: , Role-based
+hidden: False
+exams: 
+uid: certification.d365-customer-experience-analyst-associate
+title: Microsoft Certified: Dynamics 365 Customer Experience Analyst Associate
+last_modified: 2025-11-21T22:54:00Z
+locale: en-us
+products: dynamics, dynamics-365, dynamics-customer-engagement
+display_products: Dynamics, Dynamics 365, Customer Engagement apps
+url: /credentials/certifications/d365-customer-experience-analyst-associate/

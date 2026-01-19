@@ -1,0 +1,46 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "functional-consultant"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "business-applications",
+    "business-reporting",
+    "finance-accounting"
+  ],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Functional Consultant"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Business applications",
+    "Business reporting",
+    "Finance and accounting"
+  ],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.d365-functional-consultant-financials",
+  "title": "Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate",
+  "last_modified": "2025-07-25T20:05:00Z",
+  "locale": "en-us",
+  "products": [
+    "dynamics-365"
+  ],
+  "display_products": [
+    "Dynamics 365"
+  ],
+  "url": "/credentials/certifications/d365-functional-consultant-financials/"
+}

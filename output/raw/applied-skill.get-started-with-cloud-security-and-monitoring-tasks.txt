@@ -1,0 +1,17 @@
+icon_url: None
+roles: security-engineer
+levels: beginner
+subjects: security, cloud-security
+credential_types: applied skills
+display_roles: Security Engineer
+display_levels: Beginner
+display_subjects: Security, Cloud security
+display_credential_types: 
+hidden: False
+uid: applied-skill.get-started-with-cloud-security-and-monitoring-tasks
+title: Microsoft Applied Skills: Get started with cloud security and monitoring tasks
+last_modified: 2025-06-24T15:27:00Z
+locale: en-us
+products: azure, azure-firewall, azure-key-vault, azure-monitor
+display_products: Azure, Azure Firewall, Azure Key Vault, Azure Monitor
+url: /credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/

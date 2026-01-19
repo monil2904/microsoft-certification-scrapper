@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-associate-badge.svg
+roles: business-user
+levels: intermediate
+subjects: 
+credential_types: certification, mos
+display_roles: Business User
+display_levels: Intermediate
+display_subjects: 
+display_credential_types: , MOS
+hidden: False
+exams: 
+uid: certification.mos-powerpoint-associate-365-apps
+title: Microsoft Office Specialist: PowerPoint Associate (Microsoft 365 Apps)
+last_modified: 2025-02-05T01:17:00Z
+locale: en-us
+products: office-powerpoint
+display_products: PowerPoint
+url: /credentials/certifications/mos-powerpoint-associate-m365-apps/

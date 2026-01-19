@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-associate-badge.svg
+roles: data-engineer, data-analyst
+levels: intermediate
+subjects: data-management, data-analytics
+credential_types: certification, role-based
+display_roles: Data Engineer, Data Analyst
+display_levels: Intermediate
+display_subjects: Data management, Data analytics
+display_credential_types: , Role-based
+hidden: False
+exams: 
+uid: certification.fabric-analytics-engineer-associate
+title: Microsoft Certified: Fabric Analytics Engineer Associate
+last_modified: 2025-12-17T02:01:00Z
+locale: en-us
+products: fabric
+display_products: Microsoft Fabric
+url: /credentials/certifications/fabric-analytics-engineer-associate/

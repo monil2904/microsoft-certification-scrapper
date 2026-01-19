@@ -1,0 +1,17 @@
+icon_url: None
+roles: administrator, identity-access-admin
+levels: beginner
+subjects: security, identity-access
+credential_types: applied skills
+display_roles: Administrator, Identity and Access Administrator
+display_levels: Beginner
+display_subjects: Security, Identity and access
+display_credential_types: 
+hidden: False
+uid: applied-skill.get-started-with-identities-and-access-using-microsoft-entra
+title: Microsoft Applied Skills: Get started with identities and access using Microsoft Entra
+last_modified: 2025-10-11T05:56:00Z
+locale: en-us
+products: entra, entra-id
+display_products: Microsoft Entra, Microsoft Entra ID
+url: /credentials/applied-skills/get-started-with-identities-and-access-using-microsoft-entra/

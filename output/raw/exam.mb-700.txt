@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/certification-exam.svg
+roles: functional-consultant, solution-architect
+levels: advanced
+subjects: 
+credential_types: examination
+display_roles: Functional Consultant, Solution Architect
+display_levels: Advanced
+display_subjects: 
+display_credential_types: 
+hidden: False
+exam_display_name: MB-700
+uid: exam.mb-700
+title: Microsoft Dynamics 365: Finance and Operations Apps Solution Architect
+last_modified: 2025-10-14T16:19:00Z
+locale: en-us
+products: dynamics-365
+display_products: Dynamics 365
+url: /credentials/certifications/exams/mb-700/

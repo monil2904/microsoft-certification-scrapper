@@ -1,0 +1,46 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+  "roles": [
+    "business-user"
+  ],
+  "levels": [
+    "advanced"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "mos"
+  ],
+  "display_roles": [
+    "Business User"
+  ],
+  "display_levels": [
+    "Advanced"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "MOS"
+  ],
+  "hidden": false,
+  "exams": [
+    {
+      "uid": "exam.mo-211",
+      "display_name": "MO-211",
+      "url": "/credentials/certifications/exams/mo-211/"
+    }
+  ],
+  "uid": "certification.mos-expert-m365-apps",
+  "title": "Microsoft Office Specialist: Expert (Microsoft 365 Apps)",
+  "last_modified": "2025-02-05T01:17:00Z",
+  "locale": "en-us",
+  "products": [
+    "office-word",
+    "office-excel"
+  ],
+  "display_products": [
+    "Word",
+    "Excel"
+  ],
+  "url": "/credentials/certifications/microsoft-office-specialist-expert-m365-apps/"
+}

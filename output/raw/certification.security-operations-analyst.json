@@ -1,0 +1,42 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "security-operations-analyst"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "security"
+  ],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Security Operations Analyst"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Security"
+  ],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.security-operations-analyst",
+  "title": "Microsoft Certified: Security Operations Analyst Associate",
+  "last_modified": "2025-12-23T19:52:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/security-operations-analyst/"
+}

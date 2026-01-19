@@ -1,0 +1,36 @@
+{
+  "icon_url": "/media/learn/certification/badges/certification-exam.svg",
+  "roles": [
+    "business-user"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "examination"
+  ],
+  "display_roles": [
+    "Business User"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "exam_display_name": "77-729",
+  "uid": "exam.77-729",
+  "title": "Microsoft PowerPoint (Office 2016)",
+  "last_modified": "2023-12-15T19:39:00Z",
+  "locale": "en-us",
+  "products": [
+    "office-powerpoint"
+  ],
+  "display_products": [
+    "PowerPoint"
+  ],
+  "url": "/credentials/certifications/exams/77-729/"
+}

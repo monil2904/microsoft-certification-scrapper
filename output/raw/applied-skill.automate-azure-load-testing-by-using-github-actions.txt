@@ -1,0 +1,17 @@
+icon_url: None
+roles: developer
+levels: intermediate
+subjects: business-applications, automation
+credential_types: applied skills
+display_roles: Developer
+display_levels: Intermediate
+display_subjects: Business applications, Automation
+display_credential_types: 
+hidden: False
+uid: applied-skill.automate-azure-load-testing-by-using-github-actions
+title: Microsoft Applied Skills: Automate Azure Load Testing by using GitHub Actions
+last_modified: 2025-06-24T19:57:00Z
+locale: en-us
+products: github
+display_products: GitHub
+url: /credentials/applied-skills/automate-azure-load-testing-by-using-github-actions/

@@ -1,0 +1,17 @@
+icon_url: None
+roles: ip-admin, security-operations-analyst
+levels: intermediate
+subjects: security, compliance
+credential_types: applied skills
+display_roles: Information Protection and Compliance Administrator, Security Operations Analyst
+display_levels: Intermediate
+display_subjects: Security, Compliance
+display_credential_types: 
+hidden: False
+uid: applied-skill.implement-information-protection-and-data-loss-prevention-by-using-microsoft-purview
+title: Microsoft Applied Skills: Implement information protection and data loss prevention by using Microsoft Purview
+last_modified: 2025-10-01T14:52:00Z
+locale: en-us
+products: microsoft-purview, compliance-manager
+display_products: Microsoft Purview, Microsoft Purview Compliance Manager
+url: /credentials/applied-skills/implement-information-protection-and-data-loss-prevention-by-using-microsoft-purview/

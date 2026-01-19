@@ -1,0 +1,42 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "developer"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "app-development"
+  ],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Developer"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Application development"
+  ],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.azure-developer",
+  "title": "Microsoft Certified: Azure Developer Associate",
+  "last_modified": "2026-01-15T16:14:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/azure-developer/"
+}

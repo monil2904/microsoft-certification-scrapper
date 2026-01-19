@@ -1,0 +1,38 @@
+{
+  "icon_url": "/media/learn/certification/badges/certification-exam.svg",
+  "roles": [
+    "functional-consultant"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "examination"
+  ],
+  "display_roles": [
+    "Functional Consultant"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "exam_display_name": "MB-300",
+  "uid": "exam.mb-300",
+  "title": "Microsoft Dynamics 365: Core Finance and Operations",
+  "last_modified": "2024-03-01T15:59:00Z",
+  "locale": "en-us",
+  "products": [
+    "dynamics-365",
+    "dynamics-finance"
+  ],
+  "display_products": [
+    "Dynamics 365",
+    "Finance"
+  ],
+  "url": "/credentials/certifications/exams/mb-300/"
+}

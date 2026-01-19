@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/certification-exam.svg
+roles: functional-consultant
+levels: advanced
+subjects: 
+credential_types: examination
+display_roles: Functional Consultant
+display_levels: Advanced
+display_subjects: 
+display_credential_types: 
+hidden: False
+exam_display_name: MB-335
+uid: exam.mb-335
+title: Microsoft Dynamics 365 Supply Chain Management Functional Consultant Expert
+last_modified: 2025-07-07T23:29:00Z
+locale: en-us
+products: dynamics-365, dynamics-scm
+display_products: Dynamics 365, Supply Chain Management
+url: /credentials/certifications/exams/mb-335/

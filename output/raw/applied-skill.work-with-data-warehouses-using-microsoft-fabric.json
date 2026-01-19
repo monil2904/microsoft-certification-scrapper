@@ -1,0 +1,43 @@
+{
+  "icon_url": null,
+  "roles": [
+    "data-engineer"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "data-management",
+    "data-engineering",
+    "data-analytics"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "Data Engineer"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Data management",
+    "Data engineering",
+    "Data analytics"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.work-with-data-warehouses-using-microsoft-fabric",
+  "title": "Microsoft Applied Skills: Implement a data warehouse in Microsoft Fabric",
+  "last_modified": "2025-09-25T10:38:00Z",
+  "locale": "en-us",
+  "products": [
+    "fabric"
+  ],
+  "display_products": [
+    "Microsoft Fabric"
+  ],
+  "url": "/credentials/applied-skills/work-with-data-warehouses-using-microsoft-fabric/"
+}

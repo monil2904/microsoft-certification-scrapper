@@ -1,0 +1,17 @@
+icon_url: None
+roles: database-administrator
+levels: intermediate
+subjects: data-management, databases
+credential_types: applied skills
+display_roles: Database Administrator
+display_levels: Intermediate
+display_subjects: Data management, Databases
+display_credential_types: 
+hidden: False
+uid: applied-skill.configure-and-migrate-to-azure-database-for-postgresql
+title: Microsoft Applied Skills: Configure and migrate to Azure Database for PostgreSQL
+last_modified: 2025-06-24T19:57:00Z
+locale: en-us
+products: azure, azure-database-postgresql
+display_products: Azure, Azure Database for PostgreSQL
+url: /credentials/applied-skills/configure-and-migrate-to-azure-database-for-postgresql/

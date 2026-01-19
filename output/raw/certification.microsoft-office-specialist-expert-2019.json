@@ -1,0 +1,58 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-expert-badge.svg",
+  "roles": [
+    "business-user"
+  ],
+  "levels": [
+    "advanced"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "mos"
+  ],
+  "display_roles": [
+    "Business User"
+  ],
+  "display_levels": [
+    "Advanced"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "MOS"
+  ],
+  "hidden": false,
+  "exams": [
+    {
+      "uid": "exam.mo-101",
+      "display_name": "MO-101",
+      "url": "/credentials/certifications/exams/mo-101/"
+    },
+    {
+      "uid": "exam.mo-201",
+      "display_name": "MO-201",
+      "url": "/credentials/certifications/exams/mo-201/"
+    },
+    {
+      "uid": "exam.mo-500",
+      "display_name": "MO-500",
+      "url": "/credentials/certifications/exams/mo-500/"
+    }
+  ],
+  "uid": "certification.microsoft-office-specialist-expert-2019",
+  "title": "Microsoft Office Specialist: Expert (Office 2019)",
+  "last_modified": "2025-02-05T01:17:00Z",
+  "locale": "en-us",
+  "products": [
+    "office",
+    "office-excel",
+    "office-365"
+  ],
+  "display_products": [
+    "Office",
+    "Excel",
+    "Office 365"
+  ],
+  "url": "/credentials/certifications/microsoft-office-specialist-expert-2019/"
+}

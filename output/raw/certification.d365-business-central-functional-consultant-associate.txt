@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-associate-badge.svg
+roles: functional-consultant
+levels: intermediate
+subjects: business-applications
+credential_types: certification, role-based
+display_roles: Functional Consultant
+display_levels: Intermediate
+display_subjects: Business applications
+display_credential_types: , Role-based
+hidden: False
+exams: 
+uid: certification.d365-business-central-functional-consultant-associate
+title: Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate
+last_modified: 2025-12-18T17:25:00Z
+locale: en-us
+products: dynamics-365, dynamics-business-central, power-platform
+display_products: Dynamics 365, Business Central, Microsoft Power Platform
+url: /credentials/certifications/d365-business-central-functional-consultant-associate/

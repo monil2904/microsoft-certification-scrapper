@@ -1,0 +1,17 @@
+icon_url: None
+roles: ai-engineer
+levels: intermediate
+subjects: artificial-intelligence
+credential_types: applied skills
+display_roles: AI Engineer
+display_levels: Intermediate
+display_subjects: Artificial intelligence
+display_credential_types: 
+hidden: False
+uid: applied-skill.implement-knowledge-mining-with-azure-ai-search
+title: Microsoft Applied Skills: Implement knowledge mining with Azure AI Search
+last_modified: 2025-06-24T19:57:00Z
+locale: en-us
+products: azure, azure-cognitive-search, ai-services
+display_products: Azure, Azure AI Search, Azure AI services
+url: /credentials/applied-skills/implement-knowledge-mining-with-azure-ai-search/

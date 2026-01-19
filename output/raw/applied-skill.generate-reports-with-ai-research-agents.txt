@@ -1,0 +1,17 @@
+icon_url: None
+roles: business-user
+levels: beginner
+subjects: artificial-intelligence
+credential_types: applied skills
+display_roles: Business User
+display_levels: Beginner
+display_subjects: Artificial intelligence
+display_credential_types: 
+hidden: False
+uid: applied-skill.generate-reports-with-ai-research-agents
+title: Microsoft Applied Skills: Generate reports with AI research agents
+last_modified: 2025-11-12T10:20:00Z
+locale: en-us
+products: power-platform, microsoft-copilot-studio, m365, microsoft-365-copilot
+display_products: Microsoft Power Platform, Microsoft Copilot Studio, Microsoft 365, Microsoft 365 Copilot
+url: /credentials/applied-skills/generate-reports-with-ai-research-agents/

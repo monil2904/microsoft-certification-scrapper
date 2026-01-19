@@ -1,0 +1,38 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "administrator"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Administrator"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.azure-administrator",
+  "title": "Microsoft Certified: Azure Administrator Associate",
+  "last_modified": "2025-04-29T21:54:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/azure-administrator/"
+}

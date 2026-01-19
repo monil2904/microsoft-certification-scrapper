@@ -1,0 +1,17 @@
+icon_url: None
+roles: administrator
+levels: intermediate
+subjects: security
+credential_types: applied skills
+display_roles: Administrator
+display_levels: Intermediate
+display_subjects: Security
+display_credential_types: 
+hidden: False
+uid: applied-skill.secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls
+title: Microsoft Applied Skills: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls
+last_modified: 2025-05-21T16:47:00Z
+locale: en-us
+products: microsoft-defender, defender-for-cloud, azure
+display_products: Microsoft Defender, Microsoft Defender for Cloud, Azure
+url: /credentials/applied-skills/secure-azure-services-and-workloads-with-microsoft-defender-for-cloud-regulatory-compliance-controls/

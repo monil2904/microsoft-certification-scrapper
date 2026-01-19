@@ -1,0 +1,18 @@
+icon_url: /media/learn/certification/badges/microsoft-certified-expert-badge.svg
+roles: business-user
+levels: intermediate
+subjects: 
+credential_types: certification, role-based
+display_roles: Business User
+display_levels: Intermediate
+display_subjects: 
+display_credential_types: , Role-based
+hidden: False
+exams: 
+uid: certification.microsoft-certified-educator
+title: Microsoft Certified Educator
+last_modified: 2025-02-05T01:17:00Z
+locale: en-us
+products: windows
+display_products: Windows
+url: /credentials/certifications/microsoft-certified-educator/

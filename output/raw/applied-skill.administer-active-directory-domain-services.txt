@@ -1,0 +1,17 @@
+icon_url: None
+roles: administrator
+levels: intermediate
+subjects: business-applications, device-management, infrastructure
+credential_types: applied skills
+display_roles: Administrator
+display_levels: Intermediate
+display_subjects: Business applications, Device management, Technical infrastructure
+display_credential_types: 
+hidden: False
+uid: applied-skill.administer-active-directory-domain-services
+title: Microsoft Applied Skills: Administer Active Directory Domain Services
+last_modified: 2025-05-21T16:47:00Z
+locale: en-us
+products: windows, active-directory
+display_products: Windows, Active Directory
+url: /credentials/applied-skills/administer-active-directory-domain-services/

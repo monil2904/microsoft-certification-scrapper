@@ -1,0 +1,38 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg",
+  "roles": [
+    "administrator"
+  ],
+  "levels": [
+    "beginner"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "fundamentals"
+  ],
+  "display_roles": [
+    "Administrator"
+  ],
+  "display_levels": [
+    "Beginner"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "Fundamentals"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.azure-fundamentals",
+  "title": "Microsoft Certified: Azure Fundamentals",
+  "last_modified": "2026-01-15T16:14:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/azure-fundamentals/"
+}

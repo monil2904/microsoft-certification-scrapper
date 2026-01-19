@@ -1,0 +1,48 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "business-user"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [],
+  "credential_types": [
+    "certification",
+    "mos"
+  ],
+  "display_roles": [
+    "Business User"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [],
+  "display_credential_types": [
+    "",
+    "MOS"
+  ],
+  "hidden": false,
+  "exams": [
+    {
+      "uid": "exam.mo-110",
+      "display_name": "MO-110",
+      "url": "/credentials/certifications/exams/mo-110/"
+    }
+  ],
+  "uid": "certification.mos-associate-m365-apps",
+  "title": "Microsoft Office Specialist: Associate (Microsoft 365 Apps)",
+  "last_modified": "2025-02-05T01:17:00Z",
+  "locale": "en-us",
+  "products": [
+    "office-powerpoint",
+    "office-word",
+    "office-excel"
+  ],
+  "display_products": [
+    "PowerPoint",
+    "Word",
+    "Excel"
+  ],
+  "url": "/credentials/certifications/microsoft-office-specialist-associate-m365-apps/"
+}

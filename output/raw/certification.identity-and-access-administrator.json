@@ -1,0 +1,42 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "security-engineer"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "security"
+  ],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Security Engineer"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Security"
+  ],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.identity-and-access-administrator",
+  "title": "Microsoft Certified: Identity and Access Administrator Associate",
+  "last_modified": "2025-11-07T19:04:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/identity-and-access-administrator/"
+}

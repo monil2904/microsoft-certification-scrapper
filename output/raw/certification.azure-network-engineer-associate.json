@@ -1,0 +1,42 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "network-engineer"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "infrastructure"
+  ],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Network Engineer"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Technical infrastructure"
+  ],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.azure-network-engineer-associate",
+  "title": "Microsoft Certified: Azure Network Engineer Associate",
+  "last_modified": "2025-12-23T02:37:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/azure-network-engineer-associate/"
+}

@@ -1,0 +1,56 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+  "roles": [
+    "developer"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "app-development",
+    "backend-development",
+    "devops",
+    "business-applications",
+    "custom-app-development",
+    "infrastructure",
+    "application-management",
+    "migration"
+  ],
+  "credential_types": [
+    "certification",
+    "role-based"
+  ],
+  "display_roles": [
+    "Developer"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Application development",
+    "Backend development",
+    "DevOps",
+    "Business applications",
+    "Custom app development",
+    "Technical infrastructure",
+    "Application management",
+    "Migration"
+  ],
+  "display_credential_types": [
+    "",
+    "Role-based"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.d365-finance-and-operations-apps-developer-associate",
+  "title": "Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate",
+  "last_modified": "2025-12-31T16:52:00Z",
+  "locale": "en-us",
+  "products": [
+    "dynamics-365"
+  ],
+  "display_products": [
+    "Dynamics 365"
+  ],
+  "url": "/credentials/certifications/d365-finance-and-operations-apps-developer-associate/"
+}

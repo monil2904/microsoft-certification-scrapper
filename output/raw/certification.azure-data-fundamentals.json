@@ -1,0 +1,44 @@
+{
+  "icon_url": "/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg",
+  "roles": [
+    "data-engineer"
+  ],
+  "levels": [
+    "beginner"
+  ],
+  "subjects": [
+    "data-management",
+    "databases"
+  ],
+  "credential_types": [
+    "certification",
+    "fundamentals"
+  ],
+  "display_roles": [
+    "Data Engineer"
+  ],
+  "display_levels": [
+    "Beginner"
+  ],
+  "display_subjects": [
+    "Data management",
+    "Databases"
+  ],
+  "display_credential_types": [
+    "",
+    "Fundamentals"
+  ],
+  "hidden": false,
+  "exams": [],
+  "uid": "certification.azure-data-fundamentals",
+  "title": "Microsoft Certified: Azure Data Fundamentals",
+  "last_modified": "2025-10-31T22:09:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure"
+  ],
+  "display_products": [
+    "Azure"
+  ],
+  "url": "/credentials/certifications/azure-data-fundamentals/"
+}

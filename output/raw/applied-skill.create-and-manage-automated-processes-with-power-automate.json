@@ -1,0 +1,43 @@
+{
+  "icon_url": null,
+  "roles": [
+    "administrator"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "business-applications",
+    "automation"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "Administrator"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Business applications",
+    "Automation"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.create-and-manage-automated-processes-with-power-automate",
+  "title": "Microsoft Applied Skills: Create and manage automated processes by using Power Automate",
+  "last_modified": "2025-10-08T15:27:00Z",
+  "locale": "en-us",
+  "products": [
+    "power-platform",
+    "power-automate"
+  ],
+  "display_products": [
+    "Microsoft Power Platform",
+    "Power Automate"
+  ],
+  "url": "/credentials/applied-skills/create-and-manage-automated-processes-with-power-automate/"
+}

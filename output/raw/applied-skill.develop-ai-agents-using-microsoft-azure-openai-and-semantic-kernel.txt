@@ -1,0 +1,17 @@
+icon_url: None
+roles: ai-engineer, developer
+levels: intermediate
+subjects: artificial-intelligence, natural-language-processing
+credential_types: applied skills
+display_roles: AI Engineer, Developer
+display_levels: Intermediate
+display_subjects: Artificial intelligence, Natural language processing
+display_credential_types: 
+hidden: False
+uid: applied-skill.develop-ai-agents-using-microsoft-azure-openai-and-semantic-kernel
+title: Microsoft Applied Skills: Develop generative AI apps with Azure OpenAI and Semantic Kernel
+last_modified: 2025-04-23T19:55:00Z
+locale: en-us
+products: azure, azure-openai
+display_products: Azure, Azure OpenAI Service
+url: /credentials/applied-skills/develop-ai-agents-using-microsoft-azure-openai-and-semantic-kernel/

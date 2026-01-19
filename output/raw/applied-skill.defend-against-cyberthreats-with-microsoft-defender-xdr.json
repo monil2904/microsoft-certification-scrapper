@@ -1,0 +1,43 @@
+{
+  "icon_url": null,
+  "roles": [
+    "security-operations-analyst"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "security",
+    "threat-protection"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "Security Operations Analyst"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Security",
+    "Threat protection"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.defend-against-cyberthreats-with-microsoft-defender-xdr",
+  "title": "Microsoft Applied Skills: Defend against cyberthreats with Microsoft Defender XDR",
+  "last_modified": "2025-10-01T14:52:00Z",
+  "locale": "en-us",
+  "products": [
+    "microsoft-defender",
+    "defender-xdr"
+  ],
+  "display_products": [
+    "Microsoft Defender",
+    "Microsoft Defender XDR"
+  ],
+  "url": "/credentials/applied-skills/defend-against-cyberthreats-with-microsoft-defender-xdr/"
+}

@@ -1,0 +1,49 @@
+{
+  "icon_url": null,
+  "roles": [
+    "administrator"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "infrastructure",
+    "it-management-monitoring"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "Administrator"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Technical infrastructure",
+    "IT management and monitoring"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.deploy-and-configure-azure-monitor",
+  "title": "Microsoft Applied Skills: Deploy and configure Azure Monitor",
+  "last_modified": "2025-05-21T16:47:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure",
+    "azure-monitor",
+    "azure-virtual-machines",
+    "azure-virtual-network",
+    "windows-server"
+  ],
+  "display_products": [
+    "Azure",
+    "Azure Monitor",
+    "Azure Virtual Machines",
+    "Azure Virtual Network",
+    "Windows Server"
+  ],
+  "url": "/credentials/applied-skills/deploy-and-configure-azure-monitor/"
+}

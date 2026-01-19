@@ -1,0 +1,39 @@
+{
+  "icon_url": null,
+  "roles": [
+    "maker"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "artificial-intelligence"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "App Maker"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Artificial intelligence"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.create-agents-in-microsoft-copilot-studio",
+  "title": "Microsoft Applied Skills: Create agents in Microsoft Copilot Studio",
+  "last_modified": "2025-10-11T05:56:00Z",
+  "locale": "en-us",
+  "products": [
+    "power-platform"
+  ],
+  "display_products": [
+    "Microsoft Power Platform"
+  ],
+  "url": "/credentials/applied-skills/create-agents-in-microsoft-copilot-studio/"
+}

@@ -1,0 +1,17 @@
+icon_url: None
+roles: developer, ai-engineer, maker
+levels: intermediate
+subjects: artificial-intelligence
+credential_types: applied skills
+display_roles: Developer, AI Engineer, App Maker
+display_levels: Intermediate
+display_subjects: Artificial intelligence
+display_credential_types: 
+hidden: False
+uid: applied-skill.build-azure-ai-vision-solution
+title: Microsoft Applied Skills: Build an Azure AI Vision solution
+last_modified: 2026-01-12T21:09:00Z
+locale: en-us
+products: azure, azure-computer-vision
+display_products: Azure, Azure Computer Vision
+url: /credentials/applied-skills/build-azure-ai-vision-solution/

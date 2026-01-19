@@ -1,0 +1,17 @@
+icon_url: None
+roles: data-engineer, data-analyst
+levels: intermediate
+subjects: data-management
+credential_types: applied skills
+display_roles: Data Engineer, Data Analyst
+display_levels: Intermediate
+display_subjects: Data management
+display_credential_types: 
+hidden: False
+uid: applied-skill.implement-a-real-time-intelligence-solution-with-microsoft-fabric
+title: Microsoft Applied Skills: Implement a Real-Time Intelligence solution with Microsoft Fabric
+last_modified: 2025-09-25T10:38:00Z
+locale: en-us
+products: fabric
+display_products: Microsoft Fabric
+url: /credentials/applied-skills/implement-a-real-time-intelligence-solution-with-microsoft-fabric/

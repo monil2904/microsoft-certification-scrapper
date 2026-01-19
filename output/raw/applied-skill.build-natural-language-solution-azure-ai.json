@@ -1,0 +1,45 @@
+{
+  "icon_url": null,
+  "roles": [
+    "ai-engineer",
+    "developer",
+    "solution-architect"
+  ],
+  "levels": [
+    "intermediate"
+  ],
+  "subjects": [
+    "artificial-intelligence"
+  ],
+  "credential_types": [
+    "applied skills"
+  ],
+  "display_roles": [
+    "AI Engineer",
+    "Developer",
+    "Solution Architect"
+  ],
+  "display_levels": [
+    "Intermediate"
+  ],
+  "display_subjects": [
+    "Artificial intelligence"
+  ],
+  "display_credential_types": [
+    ""
+  ],
+  "hidden": false,
+  "uid": "applied-skill.build-natural-language-solution-azure-ai",
+  "title": "Microsoft Applied Skills: Build a natural language processing solution with Azure AI Language",
+  "last_modified": "2025-05-21T16:47:00Z",
+  "locale": "en-us",
+  "products": [
+    "azure",
+    "language-service"
+  ],
+  "display_products": [
+    "Azure",
+    "Azure AI Language"
+  ],
+  "url": "/credentials/applied-skills/build-natural-language-solution-azure-ai/"
+}
