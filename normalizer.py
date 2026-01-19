@@ -123,6 +123,7 @@ class Normalizer:
 
         # Text report generation disabled per user request
         # self.save_text_report(normalized_list)
+        return normalized_list
 
 if __name__ == "__main__":
     norm = Normalizer()

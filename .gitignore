@@ -1,1 +1,13 @@
 /output/raw
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env
+output/*.json
+!output/credentials_sample.json
+cleanup_log.txt
+env_test.txt
+env_test.py
+discover_source.py

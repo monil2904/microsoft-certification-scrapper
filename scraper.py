@@ -66,9 +66,10 @@ class MSLearnScraper:
         try:
             from normalizer import Normalizer
             norm = Normalizer()
-            norm.process_data(self.credentials)
+            return norm.process_data(self.credentials)
         except Exception as e:
             print(f"Error during auto-normalization: {e}")
+            return None
 
 if __name__ == "__main__":
     scraper = MSLearnScraper()
